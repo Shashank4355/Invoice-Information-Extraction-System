@@ -40,9 +40,3 @@ The YOLOv5 model was trained on a Kaggle dataset called "High Quality Invoice Im
 - Extend YOLOv5 training to new field classes in Method 2.
 - Integrate the pipeline into larger systems or web apps as needed.
 
-## License
-Specify your license here.
-
----
-
-Feel free to customize this README further to suit your project's details and share it with your GitHub repository.
